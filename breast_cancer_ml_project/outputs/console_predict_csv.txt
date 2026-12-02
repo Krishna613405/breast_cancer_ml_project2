@@ -1,0 +1,18 @@
+
+Read 8 patients from patient_input.csv
+
+patient_id actual_diagnosis predicted_diagnosis  malignant_probability_%  correct
+      P001           Benign              Benign                     46.5     True
+      P002        Malignant              Benign                     36.0    False
+      P003           Benign              Benign                      1.0     True
+      P004        Malignant           Malignant                    100.0     True
+      P005           Benign              Benign                     36.5     True
+      P006        Malignant           Malignant                    100.0     True
+      P007           Benign              Benign                     16.5     True
+      P008        Malignant           Malignant                     65.5     True
+
+Correct predictions: 7 of 8
+
+Full results saved to: outputs/predictions.csv
+
+Note: this is a decision-support tool for learning, not a medical diagnosis.

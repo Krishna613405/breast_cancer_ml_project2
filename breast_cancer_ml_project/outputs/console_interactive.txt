@@ -1,0 +1,88 @@
+
+==============================================================
+   BREAST TUMOUR DIAGNOSIS SUPPORT SYSTEM  (Machine Learning)
+==============================================================
+   1. Train the models and create graphs
+   2. Predict  - type the measurements of one patient
+   3. Predict  - read many patients from input/patient_input.csv
+   4. Show saved results summary
+   5. Exit
+
+Choose an option (1-5): 2
+
+Enter the 6 tumour measurements (from the lab report):
+
+  Mean radius (centre to edge of the cell nucleus)
+  usual range 6.98 to 28.11 > 11.41
+
+  Mean texture (variation of grey-scale values)
+  usual range 9.71 to 39.28 > 10.82
+
+  Mean perimeter (length of the nucleus boundary)
+  usual range 43.79 to 188.5 > 73.34
+
+  Mean area (size of the nucleus)
+  usual range 143.5 to 2501.0 > 403.3
+
+  Mean smoothness (local variation in radius)
+  usual range 0.0526 to 0.1634 > 0.09373
+
+  Mean concavity (depth of dents in the boundary)
+  usual range 0.0 to 0.4268 > 0.03512
+
+------------------------------------------------------------
+  PREDICTION           : BENIGN
+  Chance of malignant  : 1.0 %
+  Chance of benign     : 99.0 %
+------------------------------------------------------------
+  Note: this is a decision-support tool for learning, not a medical diagnosis.
+
+==============================================================
+   BREAST TUMOUR DIAGNOSIS SUPPORT SYSTEM  (Machine Learning)
+==============================================================
+   1. Train the models and create graphs
+   2. Predict  - type the measurements of one patient
+   3. Predict  - read many patients from input/patient_input.csv
+   4. Show saved results summary
+   5. Exit
+
+Choose an option (1-5): 2
+
+Enter the 6 tumour measurements (from the lab report):
+
+  Mean radius (centre to edge of the cell nucleus)
+  usual range 6.98 to 28.11 > 16.25
+
+  Mean texture (variation of grey-scale values)
+  usual range 9.71 to 39.28 > 19.51
+
+  Mean perimeter (length of the nucleus boundary)
+  usual range 43.79 to 188.5 > 109.8
+
+  Mean area (size of the nucleus)
+  usual range 143.5 to 2501.0 > 815.8
+
+  Mean smoothness (local variation in radius)
+  usual range 0.0526 to 0.1634 > 0.1026
+
+  Mean concavity (depth of dents in the boundary)
+  usual range 0.0 to 0.4268 > 0.2236
+
+------------------------------------------------------------
+  PREDICTION           : MALIGNANT
+  Chance of malignant  : 100.0 %
+  Chance of benign     : 0.0 %
+------------------------------------------------------------
+  Note: this is a decision-support tool for learning, not a medical diagnosis.
+
+==============================================================
+   BREAST TUMOUR DIAGNOSIS SUPPORT SYSTEM  (Machine Learning)
+==============================================================
+   1. Train the models and create graphs
+   2. Predict  - type the measurements of one patient
+   3. Predict  - read many patients from input/patient_input.csv
+   4. Show saved results summary
+   5. Exit
+
+Choose an option (1-5): 5
+Goodbye!

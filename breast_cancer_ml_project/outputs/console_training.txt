@@ -1,0 +1,75 @@
+
+================================================================
+  STEP 1 : LOAD THE DATA
+================================================================
+  CSV file not found - creating it from the bundled dataset ...
+ mean_radius  mean_texture  mean_perimeter  mean_area  mean_smoothness  mean_concavity  diagnosis
+       17.99         10.38          122.80     1001.0          0.11840          0.3001          1
+       20.57         17.77          132.90     1326.0          0.08474          0.0869          1
+       19.69         21.25          130.00     1203.0          0.10960          0.1974          1
+       11.42         20.38           77.58      386.1          0.14250          0.2414          1
+       20.29         14.34          135.10     1297.0          0.10030          0.1980          1
+
+================================================================
+  STEP 2 : CHECK AND CLEAN THE DATA
+================================================================
+  rows            : 569
+  columns         : 7
+  missing_values  : 0
+  duplicate_rows  : 0
+  benign_count    : 357
+  malignant_count : 212
+  rows after cleaning: 569
+
+================================================================
+  STEP 3 : SPLIT INTO TRAINING AND TEST DATA
+================================================================
+  training rows: 455   test rows: 114
+
+================================================================
+  STEP 4 : TRAIN THE MODELS
+================================================================
+  trained: Logistic Regression
+  trained: Decision Tree
+  trained: Random Forest
+
+================================================================
+  STEP 5 : EVALUATE ON UNSEEN TEST DATA
+================================================================
+                     accuracy  precision  recall     f1  roc_auc  cv_accuracy
+Logistic Regression     0.921      0.902   0.881  0.892    0.982        0.945
+Decision Tree           0.904      0.897   0.833  0.864    0.936        0.919
+Random Forest           0.956      0.951   0.929  0.940    0.982        0.952
+
+  Best model (highest recall, then F1): Random Forest
+
+  Confusion matrix  [rows = actual, columns = predicted]
+           Benign  Malignant
+Benign         70          2
+Malignant       3         39
+
+              precision    recall  f1-score   support
+
+      Benign       0.96      0.97      0.97        72
+   Malignant       0.95      0.93      0.94        42
+
+    accuracy                           0.96       114
+   macro avg       0.96      0.95      0.95       114
+weighted avg       0.96      0.96      0.96       114
+
+
+================================================================
+  STEP 6 : SAVE MODEL, GRAPHS AND RESULTS
+================================================================
+  model saved   -> models/best_model.joblib
+  graph saved   -> outputs/01_class_distribution.png
+  graph saved   -> outputs/02_feature_distribution.png
+  graph saved   -> outputs/03_correlation_heatmap.png
+  graph saved   -> outputs/04_model_comparison.png
+  graph saved   -> outputs/05_confusion_matrix.png
+  graph saved   -> outputs/06_roc_curves.png
+  graph saved   -> outputs/07_feature_importance.png
+  sample input  -> input/patient_input.csv
+  results saved -> outputs/results.json
+
+Training finished successfully.

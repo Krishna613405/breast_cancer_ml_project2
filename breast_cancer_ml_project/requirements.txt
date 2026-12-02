@@ -1,0 +1,6 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+joblib
+reportlab      # only needed to regenerate the PDF report (report/generate_report.py)
