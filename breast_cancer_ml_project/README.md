@@ -58,8 +58,5 @@ Results are saved in `outputs/predictions.csv`.
     outputs/                 graphs (PNG), results.json, predictions.csv, console logs
     report/                  PDF project report + generate_report.py
 
-## 5. Rebuild the PDF report (optional)
-Change name / college / teacher in `src/config.py`, then:
 
-    python main.py train
-    python report/generate_report.py
+    
